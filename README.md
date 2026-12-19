@@ -2,7 +2,7 @@
 
 A Windows app for tracking ChatGPT usage and switching accounts in Codex Desktop. Unofficial and independent of OpenAI.
 
-**[Download for Windows x64](https://github.com/ExteLGH/codex-account-manager/releases/latest/download/Codex-Account-Manager.exe)** · [Releases](https://github.com/ExteLGH/codex-account-manager/releases) · [License](LICENSE)
+**[Download for Windows x64](https://github.com/ExteLGH/codex-account-manager/releases/latest/download/Codex-Account-Manager.exe)** · [Releases](https://github.com/ExteLGH/codex-account-manager/releases)
 
 The standalone app includes Python and Qt. Download it from **ExteLGH/codex-account-manager**. The executable is unsigned.
 
@@ -50,4 +50,4 @@ py -3.12 -m venv .venv
 
 I’m not responsible for harm caused by anyone modifying this app to distribute malware. Download the [official release](https://github.com/ExteLGH/codex-account-manager/releases/latest) and verify its checksum.
 
-[License](LICENSE) · [Third-party notices](THIRD_PARTY.md)
+[Third-party notices](THIRD_PARTY.md)

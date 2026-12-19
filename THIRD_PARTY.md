@@ -1,6 +1,6 @@
 # Third-party notices for v1.0
 
-The BSD 3-Clause license covers the original app code. The bundled components retain their own terms.
+The [BSD 3-Clause license](licenses/BSD-3-Clause.txt) covers the original app code. The bundled components retain their own terms.
 
 - **Python 3.12.10** and included libraries. See [Python licenses and acknowledgments](licenses/Python.txt) and [CPython source](https://github.com/python/cpython/tree/v3.12.10).
 - **OpenSSL 3.0.16**, copyright The OpenSSL Project Authors. See the [Apache License 2.0](licenses/Apache-2.0.txt) and [source](https://github.com/openssl/openssl/tree/openssl-3.0.16).
