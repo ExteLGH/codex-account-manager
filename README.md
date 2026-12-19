@@ -46,6 +46,8 @@ py -3.12 -m venv .venv
 
 [main.py](main.py) contains the interface. [accounts.py](accounts.py) handles sign-in, storage, usage and switching. [manager.spec](manager.spec) defines the executable build. The usage endpoint and Codex login format can change.
 
-## License
+## Disclaimer
 
-Copyright © 2026 ExteLGH. The [BSD 3-Clause license](LICENSE) permits redistribution and modification with the required notices. Do not imply endorsement of modified builds. See [third-party notices](THIRD_PARTY.md) for bundled components.
+I’m not responsible for harm caused by anyone modifying this app to distribute malware. Download the [official release](https://github.com/ExteLGH/codex-account-manager/releases/latest) and verify its checksum.
+
+[License](LICENSE) · [Third-party notices](THIRD_PARTY.md)
