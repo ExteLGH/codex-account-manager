@@ -1,0 +1,2 @@
+# The PyInstaller build specification is executable Python.
+manager.spec linguist-language=Python linguist-detectable=true
